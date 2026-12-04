@@ -1,12 +1,12 @@
 ---
-name: "site-to-skill"
-description: "Reverse engineer a website, web app, SaaS, or developer tool into an Aside skill. Use when viewing a site and deciding or asking to build a skill from it, inspect its API/MCP/agent surfaces, or turn its capabilities into durable agent tooling."
+name: `site-to-skill`
+description: `Reverse engineer a website, web app, SaaS, or developer tool into an Aside skill. Use when viewing a site and deciding or asking to build a skill from it, inspect its API/MCP/agent surfaces, or turn its capabilities into durable agent tooling.`
 autoInject:
   keywords:
-      - "site to skill"
-      - "reverse engineer site"
-      - "make skill from site"
-      - "turn website into skill"
+      - `site to skill`
+      - `reverse engineer site`
+      - `make skill from site`
+      - `turn website into skill`
 
 ---
 
@@ -20,7 +20,7 @@ Convert an arbitrary website into an actionable, tested Aside skill that lets an
 
 ## Intent
 
-When discovering a new web tool or service in the browser, extracting its developer primitives (APIs, CLI wrappers, MCP servers, SDKs, or DSLs) produces immediate leverage.
+When discovering a new web tool or service in the browser, extracting its developer primitives (APIs, CLI wrappers, MCP servers, SDKs, or DSLs) pays off immediately.
 Instead of treating websites as static pages or manual mouse-driven UIs, this skill codifies the reverse-engineering workflow into a reproducible pipeline.
 Do not use this skill for simple site scrapers (use `derive-site-api` or webfetch) or pure design clones (use `clone-ui`).
 
@@ -38,7 +38,7 @@ Before writing code or relying on manual browser clicks, probe the website for e
 
 ### Step 2: Establish the Execution Strategy
 
-Select the highest-leverage interaction tier:
+Select the highest-value interaction tier:
 - **Tier 1 (Direct API / DSL)**: Preferred. Headless HTTP POST/GET using cookies or API tokens without opening extra tabs.
 - **Tier 2 (CLI / MCP)**: Wrap available local or remote tools in Bash scripts.
 - **Tier 3 (Browser Automation)**: When authentication or interaction is strictly DOM-based, script Playwright actions with deterministic locators.

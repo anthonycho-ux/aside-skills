@@ -1,6 +1,6 @@
 ---
-name: "enhance-prompt"
-description: "Clarify a sloppy or ambiguous prompt into a self-contained, paste-anywhere version. Use on /enhance-prompt, 'enhance this prompt', 'clean up my prompt', or a rough request. Not for conversational design discussion."
+name: `enhance-prompt`
+description: `Clarify a sloppy or ambiguous prompt into a self-contained, paste-anywhere version. Use on /enhance-prompt, 'enhance this prompt', 'clean up my prompt', or a rough request. Not for conversational design discussion.`
 autoInject:
   keywords:
     - /enhance-prompt
@@ -27,7 +27,7 @@ The user writes compressed gist-style prompts: typos left in, articles dropped, 
 3. Produce the output in this fixed order, nothing else:
 
    a. **Essence line**: one sentence, trigger plus action, no qualifiers. If the request is genuinely multi-part, pick the dominant intention and note the rest as covered in the prompt.
-   b. **Enhanced prompt**: a self-contained copyable block with Goal, Context (compact), Constraints, Success criteria, Output format expectation. Written in the user's plain voice. No machine-tell violations: no em dashes, no quotation marks of any kind, no LLM vocabulary (delve, robust, seamless, leverage as a verb, landscape, testament to, underscore, myriad), no rule-of-three triads, no contrast scaffolds, no throat-clearing opener, no act as an expert filler, no closing restatement.
+   b. **Enhanced prompt**: a self-contained copyable block with Goal, Context (compact), Constraints, Success criteria, Output format expectation. Written in the user's plain voice. No machine-tell violations: no em dashes, no quotation marks of any kind, no LLM vocabulary (the publish-gate banned list), no rule-of-three triads, no contrast scaffolds, no throat-clearing opener, no act as an expert filler, no closing restatement.
    c. **Assumptions made**: numbered list of every inference the enhanced prompt commits to (target tool, scope, audience, chosen defaults), so a misread is visible, not silent.
    d. **Open ambiguities**: at most 3 lines. Each line names the ambiguity, the default the prompt already embeds, and what changes if he corrects it. No question wall; the defaults make the prompt usable immediately.
    e. **Confidence mark**: one line, High or Medium or Low, on how well the essence matches his intent.

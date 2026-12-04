@@ -10,6 +10,8 @@ asset files.
   Install: `curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- audio-scribe`
 - [calgary-swim](calgary-swim/SKILL.md): Answer can I swim? for City of Calgary drop-in pools in one command. Use for public swim, lane swim, drop-in schedule, Canyon Meadows, Southland, any Calgary aquatic centre schedule, or pool availability.
   Install: `curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- calgary-swim`
+- [canadian-corporate-tax](canadian-corporate-tax/SKILL.md): Canadian corporate income tax expertise for preparing or reviewing a T2 corporate return, provincial corporate returns including the Alberta AT1, GST/HST returns, shareholder/owner compensation decisions, CCA and deductibility questions, and CRA late-filing penalties or compliance deadlines. Use whenever work touches a Canadian corporation's taxes, books, or CRA filings.
+  Install: `curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- canadian-corporate-tax`
 - [derive-site-api](derive-site-api/SKILL.md): Capture a site's private JSON/GraphQL API from the Aside browser, then replay it browserless over plain HTTP. Use when a site has no public API but its pages fetch JSON, when looping browser navigation, or when building a CLI for a site.
   Install: `curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- derive-site-api`
 - [enhance-prompt](enhance-prompt/SKILL.md): Clarify a sloppy or ambiguous prompt into a self-contained, paste-anywhere version. Use on /enhance-prompt, enhance this prompt, clean up my prompt, or a rough request. Not for conversational design discussion.

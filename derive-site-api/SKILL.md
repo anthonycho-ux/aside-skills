@@ -1,13 +1,13 @@
 ---
-name: "derive-site-api"
-description: "Capture a site's private JSON/GraphQL API from the Aside browser, then replay it browserless over plain HTTP. Use when a site has no public API but its pages fetch JSON, when looping browser navigation, or when building a CLI for a site."
+name: `derive-site-api`
+description: `Capture a site's private JSON/GraphQL API from the Aside browser, then replay it browserless over plain HTTP. Use when a site has no public API but its pages fetch JSON, when looping browser navigation, or when building a CLI for a site.`
 autoInject:
   keywords:
-      - "site api"
-      - "private api"
-      - "graphql"
-      - "capture api"
-      - "xhr replay"
+      - `site api`
+      - `private api`
+      - `graphql`
+      - `capture api`
+      - `xhr replay`
 
 ---
 
@@ -77,8 +77,8 @@ const target = hits.find(c => c.reqBody);
 
 ## Pitfalls
 
-- **On a 401/403, diff credentials between captures before blaming anything else.** Verified 2026-10-08 on the Hermes-side `har-derived-api-client` run: Spotify anonymous sessions keep the Bearer token stable across sessions while `client-token` rotates per session. The first 401 there was a truncated hardcoded token, not expiry — a credential diff between two captures separates the rotating fields from the durable ones instantly. Never guess which credential expired.
-- **UA rejection is site-dependent, not universal.** Many sites reject `python-urllib`/`python-requests` while accepting an identical request claiming to be Chrome (Spotify did), but Greenhouse returned HTTP 200 to both browser UA and `Python-urllib/3.11` with identical bodies (verified live 2026-10-08). Copying a real desktop Chrome UA remains the safe default — just don't assume a 403 means UA until credentials have been diffed.
+- **On a 401/403, diff credentials between captures before blaming anything else.** Verified 2026-10-08 on the Hermes-side `har-derived-api-client` run: Spotify anonymous sessions keep the Bearer token stable across sessions while `client-token` rotates per session. The first 401 there was a truncated hardcoded token, not expiry - a credential diff between two captures separates the rotating fields from the durable ones instantly. Never guess which credential expired.
+- **UA rejection is site-dependent, not universal.** Many sites reject `python-urllib`/`python-requests` while accepting an identical request claiming to be Chrome (Spotify did), but Greenhouse returned HTTP 200 to both browser UA and `Python-urllib/3.11` with identical bodies (verified live 2026-10-08). Copying a real desktop Chrome UA remains the safe default - just don't assume a 403 means UA until credentials have been diffed.
 - **Grabbing the first matching call yields an empty body.** Filter for the entry that has one.
 - **`reqBody` arrives undefined when the site passes a `Request` object** instead of url plus options. Handle both branches, clone the Request, and `await .text()` it.
 - **A snapshot showing personal looking content is not proof of login.** Check for a Log in button.
@@ -86,8 +86,8 @@ const target = hits.find(c => c.reqBody);
 - **Full navigation wipes the patch.** `page.reload()` and `page.goto()` destroy an in-page `window.fetch` patch; SPA clicks keep it alive. Trigger the capture with in-app navigation (click Home, open a result, expand a list), or re-patch after every full load. Proven 2026-08-16 on open.spotify.com: two hook installs were silently wiped by reloads before switching to in-app clicks.
 - **Truncated headers break the replay.** Logging `auth.slice(0, 80)` for readability is fine, but store the full header value. Spotify bearer tokens are ~400 chars; replaying a truncated one returns 401 while the live page's identical call succeeds. The 401 is a data bug, not an expired token.
 - **Token endpoints can be anti-abuse gated.** Spotify's `/api/token` requires a TOTP computed from a secret inside the JS bundle, so calling it directly returns 400 Unauthorized request. Capture the Authorization header from a real api-partner call instead of chasing the token endpoint.
-- **Server rendered pages have no XHR to derive.** The data came inside the HTML. Scrape it or find the interaction that does fetch JSON. An empty derivation (`No API-looking entries found`, exit 1) IS the verdict — treat it as an honest signal, not a failure of the tool (verified on Wikipedia Main Page 2026-10-08).
-- **Query semantics must be verified per site.** A `keyword` param is often plain text matching, not a structured filter: on Greenhouse Flexport, `keyword=remote` matched `Canada Remote` location text and Account Executive roles alike — it is not a remote-work filter. Read the returned rows before trusting a keyword as a digest criterion.
+- **Server rendered pages have no XHR to derive.** The data came inside the HTML. Scrape it or find the interaction that does fetch JSON. An empty derivation (`No API-looking entries found`, exit 1) IS the verdict - treat it as an honest signal, not a failure of the tool (verified on Wikipedia Main Page 2026-10-08).
+- **Query semantics must be verified per site.** A `keyword` param is often plain text matching, not a structured filter: on Greenhouse Flexport, `keyword=remote` matched `Canada Remote` location text and Account Executive roles alike - it is not a remote-work filter. Read the returned rows before trusting a keyword as a digest criterion.
 - **Rotating per-session credentials make browserless replay pointless.** When the credential that matters rotates every session (Spotify `client-token`), each replay needs a fresh capture, which means the browser stays in the loop. Use this technique for such sites only when a real token-refresh strategy exists.
 - **The capture file holds live secrets.** Treat any saved client or HAR as sensitive and delete it once the shape is understood.
 
@@ -101,11 +101,11 @@ Worked reference 2, Spotify library, 2026-08-16 (entry: 2026-08-16 19:05 MDT). S
 
 ## Worked reference 3
 
-Greenhouse public job board (Remix app), verified by Hermes `har-derived-api-client` run and independently re-verified by Sol via curl, 2026-10-08. Endpoint `GET https://job-boards.greenhouse.io/<board>?_data=routes/$url_token&keyword=<query>` — the search is a Remix loader reload, not a separate JSON search endpoint; `_data` selects the loader route. No cookies or tokens needed for public boards. Returns `jobPosts.data[]` (title, location, department) plus `departments[]` for filter construction. Replays with `urllib` stdlib, no browser in the loop. Note: keyword is text matching, not a structured filter (see Pitfalls).
+Greenhouse public job board (Remix app), verified by Hermes `har-derived-api-client` run and independently re-verified by Sol via curl, 2026-10-08. Endpoint `GET https://job-boards.greenhouse.io/<board>?_data=routes/$url_token&keyword=<query>` - the search is a Remix loader reload, not a separate JSON search endpoint; `_data` selects the loader route. No cookies or tokens needed for public boards. Returns `jobPosts.data[]` (title, location, department) plus `departments[]` for filter construction. Replays with `urllib` stdlib, no browser in the loop. Note: keyword is text matching, not a structured filter (see Pitfalls).
 
 ## Operational notes (from the 2026-10-08 Hermes verification)
 
-- **Run the skill's replay scripts directly, not through `hermes -z`.** Two `hermes -z` runs died silently with 0-byte logs under gateway/cron contention — Hermes only flushes output on completion. The capture/replay scripts are plain Python; LLM routing around them is the fragile part. The LLM's value was analysis and honest reporting, not execution.
+- **Run the skill's replay scripts directly, not through `hermes -z`.** Two `hermes -z` runs died silently with 0-byte logs under gateway/cron contention - Hermes only flushes output on completion. The capture/replay scripts are plain Python; LLM routing around them is the fragile part. The LLM's value was analysis and honest reporting, not execution.
 - **scp Python files to sov; never heredoc them.** f-string heredocs break on shell interpolation and `+` characters truncate token extraction. Write the file locally, `scp`, verify, run.
 
 ## Notes
@@ -114,9 +114,9 @@ Legal and practical boundary. This replays requests the user's own browser alrea
 
 - **Price the browser before pricing an API.** Before recommending a paid data API, check whether a logged-in page already renders the same data. If the page streams over websocket (fetch-patch captures nothing), read the rendered DOM with `snapshot()` instead. Proven 2026-10-09: TradingView's SPX options chain gave per-strike greeks, IV, OI and volume for USD 0, after a USD 5 to 199/mo API comparison had missed it. The user caught it, not the agent.
 
-## Worked reference 4 — real-time spot price without the browser (2026-10-29)
+## Worked reference 4 - real-time spot price without the browser (2026-10-29)
 
-TradingView streams quotes over a persistent WebSocket; there is nothing to distill for spot price. A fetch/XHR patch captures only `data.tradingview.com/ping` and a telemetry endpoint — the actual price feed never goes through HTTP.
+TradingView streams quotes over a persistent WebSocket; there is nothing to distill for spot price. A fetch/XHR patch captures only `data.tradingview.com/ping` and a telemetry endpoint - the actual price feed never goes through HTTP.
 
 **Working lane:** Yahoo `^GSPC` chart endpoint, plain HTTP, no auth, real-time during market hours:
 
@@ -126,6 +126,6 @@ curl -s -H "User-Agent: Mozilla/5.0" \
 # -> chart.result[0].meta.regularMarketPrice, regularMarketTime, marketState
 ```
 
-Browser fallback when a TradingView tab happens to be open: attach it, then `page.evaluate(() => document.title.match(/([\d,]+\.?\d*)\s*[▲▼]/)?.[1])` — returns e.g. `7,574.21`. This is the same price the chart streams, but it dies when the tab closes, so it is the fallback, not the primary.
+Browser fallback when a TradingView tab happens to be open: attach it, then `page.evaluate(() => document.title.match(/([\d,]+\.?\d*)\s*[▲▼]/)?.[1])` - returns e.g. `7,574.21`. This is the same price the chart streams, but it dies when the tab closes, so it is the fallback, not the primary.
 
 Lesson: when the goal is a number a logged-in page already renders, check for a plain-HTTP mirror (Yahoo, Stooq) before assuming the websocket is the only path.

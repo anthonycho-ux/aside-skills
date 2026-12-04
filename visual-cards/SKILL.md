@@ -1,12 +1,12 @@
 ---
-name: "visual-cards"
-description: "Render designed card images (diagrams, timelines, comparisons, contracts) from small HTML fragments in parchment and ink. Use whenever a reply should include a visual card. Token-efficient: the CSS system is paid once in the template."
+name: `visual-cards`
+description: `Render designed card images (diagrams, timelines, comparisons, contracts) from small HTML fragments in parchment and ink. Use whenever a reply should include a visual card. Token-efficient: the CSS system is paid once in the template.`
 autoInject:
   keywords:
-      - "visual card"
-      - "designed card"
-      - "card image"
-      - "infographic card"
+      - `visual card`
+      - `designed card`
+      - `card image`
+      - `infographic card`
 
 ---
 
@@ -29,22 +29,22 @@ Use this first. It is pure Node/WASM, no browser, no server, low token.
 
    ```json
    {
-     "tag": "Verdict",
-     "title": "Design once. Content forever.",
-     "sub": "Optional one-line explanation.",
-     "rows": [{"k":"Key", "v":"Value"}],
-     "steps": [{"q":"Step", "a":"Meaning"}],
-     "bars": [{"label":"Old", "value":"4500 tokens", "pct":100, "color":"dim"}],
-     "verdict": {"k":"Principle", "v":"Pay for structure once.", "color":"blue"},
-     "width": 680,
-     "height": 560
+     `tag`: `Verdict`,
+     `title`: `Design once. Content forever.`,
+     `sub`: `Optional one-line explanation.`,
+     `rows`: [{`k`:`Key`, `v`:`Value`}],
+     `steps`: [{`q`:`Step`, `a`:`Meaning`}],
+     `bars`: [{`label`:`Old`, `value`:`4500 tokens`, `pct`:100, `color`:`dim`}],
+     `verdict`: {`k`:`Principle`, `v`:`Pay for structure once.`, `color`:`blue`},
+     `width`: 680,
+     `height`: 560
    }
    ```
 
 3. **Render with the Satori pipeline** (satori + resvg, pure Node/WASM). The PATH prefix is required, not optional: the sandbox Bash PATH omits `~/.local/bin`, so a bare `node` call dies with `command not found` (exit 127).
 
    ```sh
-   export PATH="$HOME/.local/bin:/usr/local/bin:$PATH"
+   export PATH=`$HOME/.local/bin:/usr/local/bin:$PATH`
    node scripts/render-card.mjs /tmp/spec.json ./tmp/card.png
    ```
 
@@ -66,7 +66,7 @@ Use the old HTML/Orca renderer only when full CSS fidelity is required.
 
 ## Design requirements
 
-- **Mobile-first for social visuals (2026-08-17):** any card meant for Threads, X, Instagram, or a smartphone screen renders as a portrait mobile column, roughly 540px wide, 4:5 or 9:16, larger type, thumb-first, single column. A landscape desktop card is dead on arrival on social; do not ship one unless the destination is explicitly a desktop surface.
+- **Mobile-first for social visuals (2026-08-17):** any card meant for Threads, X, Instagram, or a smartphone screen renders as a portrait mobile column, roughly 540px wide, 4:5 or 9:16, larger type, thumb-first, single column. A wide desktop card is dead on arrival on social; do not ship one unless the destination is explicitly a desktop surface.
 - **Mastery workshop gate (2026-08-16):** before rendering, name the room. The visual north star is the master workshops of Robert Greene's Mastery: the image should remind the viewer who they met in the book by standing in their room. The register lives at `memory/concepts/mastery-workshop-register.md` (Menlo Park for the builder who ships, Wild Card Gym for training, Faraday's lab for the patient probe, Einstein's patent office for first principles, Grandin's chute for design with empathy, the Wright shop for the engineering loop, Calatrava's studio for structure, Coltrane's practice room for practice, Franklin's print shop and Proust's cork-lined room for writing, Darwin's study for observation, Ramón y Cajal's attic for drawing the unseen). One line naming the room and its material palette precedes every card; the register's materials become the card's texture, and the dark dashboard skin is never the default.
 - **Two first-class registers, Light and Dark (2026-08-17).** Not a default-plus-fallback; both are real modes, chosen by content and context, same material world, same warm hand, just lit differently. Pick per subject: a night scene, a candlelit workshop (Faraday, Roach), a monitor/status surface, or an explicit request for dark reaches for Dark; everything else defaults to Light. Never the generic dark-tech dashboard or monospace terminal look in either mode, that is the anti-pattern rejected 2026-08-17 (not my style).
   - **Light (default).** Parchment ground `#f4eddd` on `#e7dcc6`, serif ink `#26221e`/`#2b2723` body text, warm amber accent `#d8a94f`/`#b5651d`/`#d9a441`, subtle grain (inline SVG feTurbulence, self-contained), a two-tone top rule as the one color move. This is the register that was called perfection.

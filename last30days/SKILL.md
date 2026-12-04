@@ -1,6 +1,6 @@
 ---
-name: "last30days"
-description: "No-API-key research on what people said in the last 30 days across Reddit, X, YouTube, LinkedIn, TikTok, Instagram, HN, Polymarket, GitHub, and web, via logged-in browser lanes. Use when Mac or omarchy agents need engagement-scored research."
+name: `last30days`
+description: `No-API-key research on what people said in the last 30 days across Reddit, X, YouTube, LinkedIn, TikTok, Instagram, HN, Polymarket, GitHub, and web, via logged-in browser lanes. Use when Mac or omarchy agents need engagement-scored research.`
 ---
 
 # last30days (fleet-native edition)
@@ -80,7 +80,7 @@ Every lane returns items in one shape so the caller's judge can merge and score:
 `no-results`, `partial`, `rate-limited`, `auth-required`, `unreachable`,
 `timeout`, `skipped-unconfigured`, `error`. A non-`ok` status never means the
 community was quiet - it means the lane did not return. Callers must not report
-"nothing on X" for `auth-required` or `timeout`.
+`nothing on X` for `auth-required` or `timeout`.
 
 ## Dispatch: omarchy -> Aside (the bridge)
 

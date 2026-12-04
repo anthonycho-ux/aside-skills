@@ -1,6 +1,6 @@
 {
   "repo": "aside-skills",
-  "count": 10,
+  "count": 11,
   "skills": [
     {
       "name": "audio-scribe",
@@ -15,6 +15,13 @@
       "description": "Answer can I swim? for City of Calgary drop-in pools in one command. Use for public swim, lane swim, drop-in schedule, Canyon Meadows, Southland, any Calgary aquatic centre schedule, or pool availability.",
       "path": "calgary-swim/SKILL.md",
       "install": "curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- calgary-swim"
+    },
+    {
+      "name": "canadian-corporate-tax",
+      "folder": "canadian-corporate-tax",
+      "description": "Canadian corporate income tax expertise for preparing or reviewing a T2 corporate return, provincial corporate returns including the Alberta AT1, GST/HST returns, shareholder/owner compensation decisions, CCA and deductibility questions, and CRA late-filing penalties or compliance deadlines. Use whenever work touches a Canadian corporation's taxes, books, or CRA filings.",
+      "path": "canadian-corporate-tax/SKILL.md",
+      "install": "curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- canadian-corporate-tax"
     },
     {
       "name": "derive-site-api",
