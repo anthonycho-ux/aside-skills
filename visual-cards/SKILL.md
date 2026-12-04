@@ -1,6 +1,6 @@
 ---
-name: `visual-cards`
-description: `Render designed card images (diagrams, timelines, comparisons, contracts) from small HTML fragments in parchment and ink. Use whenever a reply should include a visual card. Token-efficient: the CSS system is paid once in the template.`
+name: visual-cards
+description: Render designed card images (diagrams, timelines, comparisons, contracts) from small HTML fragments in parchment and ink. Use whenever a reply should include a visual card. Token-efficient: the CSS system is paid once in the template.
 autoInject:
   keywords:
       - `visual card`

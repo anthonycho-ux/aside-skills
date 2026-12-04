@@ -1,6 +1,6 @@
 ---
-name: `site-to-skill`
-description: `Reverse engineer a website, web app, SaaS, or developer tool into an Aside skill. Use when viewing a site and deciding or asking to build a skill from it, inspect its API/MCP/agent surfaces, or turn its capabilities into durable agent tooling.`
+name: site-to-skill
+description: Reverse engineer a website, web app, SaaS, or developer tool into an Aside skill. Use when viewing a site and deciding or asking to build a skill from it, inspect its API/MCP/agent surfaces, or turn its capabilities into durable agent tooling.
 autoInject:
   keywords:
       - `site to skill`

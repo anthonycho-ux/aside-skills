@@ -1,6 +1,6 @@
 ---
-name: `audio-scribe`
-description: `Transcribe a voice memo or audio file with Gemini and polish it into clean text; Whisper on Workers AI is the fallback. Use when the user drops an audio file or says scribe, transcribe, 음성 메모 정리, 받아쓰기, voice memo to text, or dictation cleanup.`
+name: audio-scribe
+description: Transcribe a voice memo or audio file with Gemini and polish it into clean text; Whisper on Workers AI is the fallback. Use when the user drops an audio file or says scribe, transcribe, 음성 메모 정리, 받아쓰기, voice memo to text, or dictation cleanup.
 autoInject:
   keywords:
       - `transcribe`

@@ -1,6 +1,6 @@
 ---
-name: `har-derived-api-client`
-description: `Turn one browser session's XHR/fetch traffic into a plain HTTP client for a site's private API. In Aside, capture calls in the logged-in browser via the fetch/XHR patch (derive-site-api), dump them as HAR, then distill with har_to_client.py and replay with plain HTTP. Use when a site has no public API, when looping browser navigation, or when building a CLI for a site. Port of NousResearch/hermes-agent optional-skills/web-development/har-derived-api-client (MIT).`
+name: har-derived-api-client
+description: Turn one browser session's XHR/fetch traffic into a plain HTTP client for a site's private API. In Aside, capture calls in the logged-in browser via the fetch/XHR patch (derive-site-api), dump them as HAR, then distill with har_to_client.py and replay with plain HTTP. Use when a site has no public API, when looping browser navigation, or when building a CLI for a site. Port of NousResearch/hermes-agent optional-skills/web-development/har-derived-api-client (MIT).
 autoInject:
   keywords:
       - `har file`

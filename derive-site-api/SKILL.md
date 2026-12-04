@@ -1,6 +1,6 @@
 ---
-name: `derive-site-api`
-description: `Capture a site's private JSON/GraphQL API from the Aside browser, then replay it browserless over plain HTTP. Use when a site has no public API but its pages fetch JSON, when looping browser navigation, or when building a CLI for a site.`
+name: derive-site-api
+description: Capture a site's private JSON/GraphQL API from the Aside browser, then replay it browserless over plain HTTP. Use when a site has no public API but its pages fetch JSON, when looping browser navigation, or when building a CLI for a site.
 autoInject:
   keywords:
       - `site api`

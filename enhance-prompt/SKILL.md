@@ -1,6 +1,6 @@
 ---
-name: `enhance-prompt`
-description: `Clarify a sloppy or ambiguous prompt into a self-contained, paste-anywhere version. Use on /enhance-prompt, 'enhance this prompt', 'clean up my prompt', or a rough request. Not for conversational design discussion.`
+name: enhance-prompt
+description: Clarify a sloppy or ambiguous prompt into a self-contained, paste-anywhere version. Use on /enhance-prompt, 'enhance this prompt', 'clean up my prompt', or a rough request. Not for conversational design discussion.
 autoInject:
   keywords:
     - /enhance-prompt
