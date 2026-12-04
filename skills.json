@@ -1,0 +1,76 @@
+{
+  "repo": "aside-skills",
+  "count": 10,
+  "skills": [
+    {
+      "name": "audio-scribe",
+      "folder": "audio-scribe",
+      "description": "Transcribe a voice memo or audio file with Gemini and polish it into clean text; Whisper on Workers AI is the fallback. Use when the user drops an audio file or says scribe, transcribe, 음성 메모 정리, 받아쓰기, voice memo to text, or dictation cleanup.",
+      "path": "audio-scribe/SKILL.md",
+      "install": "curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- audio-scribe"
+    },
+    {
+      "name": "calgary-swim",
+      "folder": "calgary-swim",
+      "description": "Answer can I swim? for City of Calgary drop-in pools in one command. Use for public swim, lane swim, drop-in schedule, Canyon Meadows, Southland, any Calgary aquatic centre schedule, or pool availability.",
+      "path": "calgary-swim/SKILL.md",
+      "install": "curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- calgary-swim"
+    },
+    {
+      "name": "derive-site-api",
+      "folder": "derive-site-api",
+      "description": "Capture a site's private JSON/GraphQL API from the Aside browser, then replay it browserless over plain HTTP. Use when a site has no public API but its pages fetch JSON, when looping browser navigation, or when building a CLI for a site.",
+      "path": "derive-site-api/SKILL.md",
+      "install": "curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- derive-site-api"
+    },
+    {
+      "name": "enhance-prompt",
+      "folder": "enhance-prompt",
+      "description": "Clarify a sloppy or ambiguous prompt into a self-contained, paste-anywhere version. Use on /enhance-prompt, enhance this prompt, clean up my prompt, or a rough request. Not for conversational design discussion.",
+      "path": "enhance-prompt/SKILL.md",
+      "install": "curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- enhance-prompt"
+    },
+    {
+      "name": "google-forms",
+      "folder": "google-forms",
+      "description": "Fill and submit Google Forms deterministically - direct HTTP POST recipe that bypasses browser autofill, plus the read-back rule for browser fills. Use whenever a task lands on a docs.google.com/forms URL.",
+      "path": "google-forms/SKILL.md",
+      "install": "curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- google-forms"
+    },
+    {
+      "name": "har-derived-api-client",
+      "folder": "har-derived-api-client",
+      "description": "Turn one browser session's XHR/fetch traffic into a plain HTTP client for a site's private API. In Aside, capture calls in the logged-in browser via the fetch/XHR patch (derive-site-api), dump them as HAR, then distill with har_to_client.py and replay with plain HTTP. Use when a site has no public API, when looping browser navigation, or when building a CLI for a site. Port of NousResearch/hermes-agent optional-skills/web-development/har-derived-api-client (MIT).",
+      "path": "har-derived-api-client/SKILL.md",
+      "install": "curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- har-derived-api-client"
+    },
+    {
+      "name": "insane-search",
+      "folder": "insane-search",
+      "description": "Fetch bot-blocked pages WebFetch and curl cannot reach. Use on 402/403/429, Access Denied, or challenges, or for X, Reddit, Naver, Coupang, fmkorea, Medium, LinkedIn. Korean: 사이트 차단, 봇 차단, 쿠팡, 네이버. NOT for lookups WebSearch answers.",
+      "path": "insane-search/SKILL.md",
+      "install": "curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- insane-search"
+    },
+    {
+      "name": "last30days",
+      "folder": "last30days",
+      "description": "No-API-key research on what people said in the last 30 days across Reddit, X, YouTube, LinkedIn, TikTok, Instagram, HN, Polymarket, GitHub, and web, via logged-in browser lanes. Use when Mac or omarchy agents need engagement-scored research.",
+      "path": "last30days/SKILL.md",
+      "install": "curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- last30days"
+    },
+    {
+      "name": "site-to-skill",
+      "folder": "site-to-skill",
+      "description": "Reverse engineer a website, web app, SaaS, or developer tool into an Aside skill. Use when viewing a site and deciding or asking to build a skill from it, inspect its API/MCP/agent surfaces, or turn its capabilities into durable agent tooling.",
+      "path": "site-to-skill/SKILL.md",
+      "install": "curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- site-to-skill"
+    },
+    {
+      "name": "visual-cards",
+      "folder": "visual-cards",
+      "description": "Render designed card images (diagrams, timelines, comparisons, contracts) from small HTML fragments in parchment and ink. Use whenever a reply should include a visual card. Token-efficient: the CSS system is paid once in the template.",
+      "path": "visual-cards/SKILL.md",
+      "install": "curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- visual-cards"
+    }
+  ]
+}

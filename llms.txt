@@ -1,0 +1,28 @@
+# aside-skills
+
+Catalog of reusable agent skills. Each skill lives in one folder
+at the repo root with a SKILL.md entry point plus reference and
+asset files.
+
+## Skills
+
+- [audio-scribe](audio-scribe/SKILL.md): Transcribe a voice memo or audio file with Gemini and polish it into clean text; Whisper on Workers AI is the fallback. Use when the user drops an audio file or says scribe, transcribe, 음성 메모 정리, 받아쓰기, voice memo to text, or dictation cleanup.
+  Install: `curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- audio-scribe`
+- [calgary-swim](calgary-swim/SKILL.md): Answer can I swim? for City of Calgary drop-in pools in one command. Use for public swim, lane swim, drop-in schedule, Canyon Meadows, Southland, any Calgary aquatic centre schedule, or pool availability.
+  Install: `curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- calgary-swim`
+- [derive-site-api](derive-site-api/SKILL.md): Capture a site's private JSON/GraphQL API from the Aside browser, then replay it browserless over plain HTTP. Use when a site has no public API but its pages fetch JSON, when looping browser navigation, or when building a CLI for a site.
+  Install: `curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- derive-site-api`
+- [enhance-prompt](enhance-prompt/SKILL.md): Clarify a sloppy or ambiguous prompt into a self-contained, paste-anywhere version. Use on /enhance-prompt, enhance this prompt, clean up my prompt, or a rough request. Not for conversational design discussion.
+  Install: `curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- enhance-prompt`
+- [google-forms](google-forms/SKILL.md): Fill and submit Google Forms deterministically - direct HTTP POST recipe that bypasses browser autofill, plus the read-back rule for browser fills. Use whenever a task lands on a docs.google.com/forms URL.
+  Install: `curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- google-forms`
+- [har-derived-api-client](har-derived-api-client/SKILL.md): Turn one browser session's XHR/fetch traffic into a plain HTTP client for a site's private API. In Aside, capture calls in the logged-in browser via the fetch/XHR patch (derive-site-api), dump them as HAR, then distill with har_to_client.py and replay with plain HTTP. Use when a site has no public API, when looping browser navigation, or when building a CLI for a site. Port of NousResearch/hermes-agent optional-skills/web-development/har-derived-api-client (MIT).
+  Install: `curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- har-derived-api-client`
+- [insane-search](insane-search/SKILL.md): Fetch bot-blocked pages WebFetch and curl cannot reach. Use on 402/403/429, Access Denied, or challenges, or for X, Reddit, Naver, Coupang, fmkorea, Medium, LinkedIn. Korean: 사이트 차단, 봇 차단, 쿠팡, 네이버. NOT for lookups WebSearch answers.
+  Install: `curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- insane-search`
+- [last30days](last30days/SKILL.md): No-API-key research on what people said in the last 30 days across Reddit, X, YouTube, LinkedIn, TikTok, Instagram, HN, Polymarket, GitHub, and web, via logged-in browser lanes. Use when Mac or omarchy agents need engagement-scored research.
+  Install: `curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- last30days`
+- [site-to-skill](site-to-skill/SKILL.md): Reverse engineer a website, web app, SaaS, or developer tool into an Aside skill. Use when viewing a site and deciding or asking to build a skill from it, inspect its API/MCP/agent surfaces, or turn its capabilities into durable agent tooling.
+  Install: `curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- site-to-skill`
+- [visual-cards](visual-cards/SKILL.md): Render designed card images (diagrams, timelines, comparisons, contracts) from small HTML fragments in parchment and ink. Use whenever a reply should include a visual card. Token-efficient: the CSS system is paid once in the template.
+  Install: `curl -fsSL https://raw.githubusercontent.com/anthonycho-ux/aside-skills/main/install.sh | sh -s -- visual-cards`
