@@ -1,6 +1,6 @@
 ---
-name: "canadian-corporate-tax"
-description: "Canadian corporate income tax expertise for preparing or reviewing a T2 corporate return, provincial corporate returns including the Alberta AT1, GST/HST returns, shareholder/owner compensation decisions, CCA and deductibility questions, and CRA late-filing penalties or compliance deadlines. Use whenever work touches a Canadian corporation's taxes, books, or CRA filings."
+name: canadian-corporate-tax
+description: Canadian corporate income tax expertise for preparing or reviewing a T2 corporate return, provincial corporate returns including the Alberta AT1, GST/HST returns, shareholder/owner compensation decisions, CCA and deductibility questions, and CRA late-filing penalties or compliance deadlines. Use whenever work touches a Canadian corporation's taxes, books, or CRA filings.
 ---
 
 # Canadian Corporate Tax
@@ -38,7 +38,7 @@ This skill carries operating knowledge for preparing, reviewing, or advising on 
 | File | Load it for |
 |---|---|
 | `references/federal-corporate-tax.md` | T2 structure and schedules, CCPC status, small business deduction and its grinds, federal rates, active vs investment income, RDTOH, integration theory, filing/payment deadlines, losses |
-| `references/deductions-and-cca.md` | Whether an expense is deductible, capital vs current, all CCA classes and UCC mechanics, immediate expensing status, restricted deductions, the 'corp paid for X' decision table |
+| `references/deductions-and-cca.md` | Whether an expense is deductible, capital vs current, all CCA classes and UCC mechanics, immediate expensing status, restricted deductions, the corp paid for X decision table |
 | `references/owner-compensation.md` | Salary vs dividend vs shareholder loan, T4/T5 slips and deadlines, shareholder benefits, TOSI, personal services business risk, characterizing draws after a year has ended |
 | `references/alberta-at1.md` | Alberta's separately administered corporate tax, AT1 filing requirement and exemption criteria, Alberta rates and deadlines |
 | `references/gst-hst-and-compliance.md` | GST/HST registration, filing frequencies, ITCs, quick method, the full compliance calendar, every penalty formula, records retention, voluntary disclosure |
