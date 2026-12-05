@@ -3,6 +3,10 @@ name: canadian-corporate-tax
 description: Canadian corporate income tax expertise for preparing or reviewing a T2 corporate return, provincial corporate returns including the Alberta AT1, GST/HST returns, shareholder/owner compensation decisions, CCA and deductibility questions, and CRA late-filing penalties or compliance deadlines. Use whenever work touches a Canadian corporation's taxes, books, or CRA filings.
 ---
 
+## Source and currency notice
+
+This skill distills public guidance from the Canada Revenue Agency and federal statute text; Crown copyright material, cited and linked to the source pages. Content was verified for tax year 2025 and 2026 payroll and filing rules. Dollar thresholds, rates, and deadlines change every year: re-verify every figure against the linked canada.ca pages for the year in question before relying on it. Operating knowledge, not tax advice; a real filing gets reviewed by someone licensed.
+
 # Canadian Corporate Tax
 
 ## Goal
