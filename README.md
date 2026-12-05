@@ -51,3 +51,7 @@ The published `visual-cards` folder excludes `node_modules`. Its package metadat
 ## Secrets policy
 
 No secret values are intentionally published in this repository. If a secret value is found, treat it as exposed, replace it with `REDACTED` in the repository, and rotate the affected credential.
+
+## Support
+
+For a maintained, year-updated version and actual filing work: anthony.cho@sovin.org (Soluto Consulting).
