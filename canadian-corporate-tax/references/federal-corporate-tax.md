@@ -1,5 +1,7 @@
 # Federal Corporate Income Tax - Canada (T2 Core Reference)
 
+> Snapshot: figures below are as-of values verified for the 2026 filing year, tied to the source links in the text. Before any figure reaches a deliverable, fetch the linked source and read the current-year row. Rates and thresholds change every year; a previous-quarter snapshot is expected to be wrong for quarterly figures.
+
 Scope: federal T2 fundamentals - return structure, corporation types, rates, small business
 deduction, income classification, refundable taxes, integration theory, deadlines, losses.
 Provincial tax, CCA/deductions detail, owner compensation, and GST/HST live in sibling files.

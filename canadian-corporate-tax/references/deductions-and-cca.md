@@ -1,5 +1,7 @@
 # Canadian Corporate Tax - Deductions & Capital Cost Allowance
 
+> Snapshot: figures below are as-of values verified for the 2026 filing year, tied to the source links in the text. Before any figure reaches a deliverable, fetch the linked source and read the current-year row. Rates and thresholds change every year; a previous-quarter snapshot is expected to be wrong for quarterly figures.
+
 Scope: what a Canadian corporation may deduct in computing income from a business or
 property, and how capital assets are written off for tax. Federal (ITA) rules; provincial
 income tax generally piggybacks on the federal computation of income. Written generically
@@ -76,7 +78,7 @@ Income Tax Regulations Part XI and Schedule II), or, if it is not depreciable pr
 to adjusted cost base and recovered only on disposition. Misclassification is one of the two
 or three most common corporate audit adjustments.
 
-CRA's plain-language framing: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/business-expenses.html#current
+CRA's plain-language framing: https://www.canada.ca/en/revenue-agency/services/tax/businesses/small-businesses-self-employed-income/business-income-tax-reporting/business-expenses.html#current
 
 **Tests used, in rough order of weight:**
 
@@ -218,7 +220,7 @@ enactment for accounting purposes) and received **Royal Assent on March 26, 2026
    addition, i.e. effectively 3× the normal first-year deduction). Phase-out began for
    property available for use after 2023 (2024-2027: enhanced allowance reduced to 2× the
    normal first-year deduction; nil after 2027).
-   https://www.canada.ca/en/revenue-agency/services/tax/businesses/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/claiming-capital-cost-allowance/accelerated-investment-incentive.html
+   https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/claiming-capital-cost-allowance/accelerated-investment-incentive.html
    (canonical URL: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/claiming-capital-cost-allowance/accelerated-investment-incentive.html)
 
 2. **CCPC $1.5M immediate expensing (2021-2023) - EXPIRED.** The temporary measure allowing
@@ -339,7 +341,7 @@ A passenger vehicle is generally an automobile seating the driver plus up to eig
 designed primarily to carry people - which sweeps in most SUVs and many extended-cab pickups.
 Specific exclusions exist for vehicles used ≥90% (or, for some pickups, >50%) in the business
 of transporting goods, equipment or passengers.
-https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/motor-vehicle-expenses/types-vehicle.html
+https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/business-expenses/motor-vehicle-expenses/deductible-expenses.html
 
 **2025 limits** (Department of Finance annual announcement, Dec 2024 - the figures change most
 years; always re-verify):
@@ -513,7 +515,7 @@ records** at their place of business or residence in Canada, in such form and co
 information as will enable the taxes payable to be determined.
 https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-230.html
 CRA guidance hub: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/keeping-records.html
-Requirements detail: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/keeping-records/what-records-book-keeping-requirements-your-business.html
+Requirements detail: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/business-records.html
 
 **What adequate means.**
 - A permanent, orderly set of accounts supported by **source documents** - not a spreadsheet

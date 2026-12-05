@@ -1,5 +1,7 @@
 # Owner Compensation - Moving Money from a Corporation to Its Shareholder (Canada, federal)
 
+> Snapshot: figures below are as-of values verified for the 2026 filing year, tied to the source links in the text. Before any figure reaches a deliverable, fetch the linked source and read the current-year row. Rates and thresholds change every year; a previous-quarter snapshot is expected to be wrong for quarterly figures.
+
 Scope: how a Canadian-controlled private corporation (CCPC) legitimately pays its shareholder-employee, and the traps around informal draws. Generic reference - the corporation and the shareholder. Federal rules only; provincial rates/credits are covered in the provincial lane. Dollar thresholds and rates change annually - always re-verify against the linked canada.ca page for the year in question.
 
 ---
@@ -31,7 +33,7 @@ Reference - corporation income tax basics: https://www.canada.ca/en/revenue-agen
 - Salary must be *paid* (or recorded as paid, with source deductions remitted) - an accrual with no payment and no remittance is not a valid salary.
 
 ### 2.2 Payroll account (RP)
-The corporation must open a **payroll program account** (BN + RP0001) *before* the first remittance due date. https://www.canada.ca/en/revenue-agency/services/tax/businesses/small-businesses-self-employed-income/business-number/register-payroll-account.html
+The corporation must open a **payroll program account** (BN + RP0001) *before* the first remittance due date. https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/open-manage-payroll-account/how-register.html
 
 ### 2.3 Source deductions - what is withheld
 | Deduction | Applies to a controlling shareholder-employee? | Note |
@@ -65,11 +67,11 @@ Frequency is driven by the **average monthly withholding amount (AMWA)** of the 
 | Accelerated threshold 1 | $25,000 - $99,999.99 | Twice monthly (25th of same month / 10th of following month) |
 | Accelerated threshold 2 | $100,000+ | Up to 4× monthly, within 3 working days of each pay period end |
 
-https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/remitting-source-deductions/how-when-pay-remit-source-deductions.html
+https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/remitting-source-deductions/how-when-remit-due-dates.html
 
 Most owner-managed corporations are regular or quarterly remitters. **A December salary/bonus recorded as paid triggers a January remittance deadline** - this is the most common owner-manager trap when a year-end journal entry is used to clear a shareholder loan.
 
-**Failure-to-remit penalty (s. 227(9)):** 3% if 1-3 days late, 5% if 4-5 days, 7% if 6-7 days, 10% if more than 7 days late or not remitted; 20% for a second occurrence in the same calendar year made knowingly or through gross negligence. Interest compounds daily. https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/remitting-source-deductions/remitting-late-not.html
+**Failure-to-remit penalty (s. 227(9)):** 3% if 1-3 days late, 5% if 4-5 days, 7% if 6-7 days, 10% if more than 7 days late or not remitted; 20% for a second occurrence in the same calendar year made knowingly or through gross negligence. Interest compounds daily. https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/remitting-source-deductions/how-when-remit-make-payment.html
 
 ### 2.6 T4 filing
 - **Deadline: the last day of February following the calendar year** to which the return relates. If it falls on a Saturday, Sunday, or CRA-recognized public holiday, the next business day applies. Both *filing with CRA* and *distributing slips to employees* are due on that date. https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/file-information-returns-slip-summaries/when-to-file.html
@@ -289,7 +291,7 @@ The **excluded shares** exception is unavailable to most one-person consulting/p
 A PSB is defined in **s. 125(7)** of the ITA: a business of providing services where an individual who performs the services on behalf of the corporation (the **incorporated employee**) - or a person related to that individual - owns, directly or indirectly, **10% or more of the issued shares of any class** of the corporation or a related corporation, and the incorporated employee **would reasonably be regarded as an officer or employee of the person to whom the services are provided** but for the existence of the corporation.
 
 - Statute: https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-125.html
-- CRA landing page: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/type-corporation/personal-services-business.html
+- CRA landing page: https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-income-tax-return/tax-implications-personal-services-business.html
 - CRA obligations page (the operative one): https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-income-tax-return/tax-implications-personal-services-business/obligations-psb.html
 
 ### 8.1 The four conditions (all must be present)
@@ -392,7 +394,7 @@ Use where a shareholder withdrew money during a year that has now ended and noth
 - [ ] Maintain the shareholder loan ledger monthly, not annually.
 - [ ] Calendar the 15(2.6) one-year deadline, the source-deduction remittance dates, the 180-day bonus date, and the last-day-of-February slip deadline.
 - [ ] Get resolutions of the directors signed at the time dividends are declared.
-- [ ] If a **voluntary disclosure** is warranted for unreported benefits or unremitted source deductions, consider the VDP before CRA contact: https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/voluntary-disclosures-program.html
+- [ ] If a **voluntary disclosure** is warranted for unreported benefits or unremitted source deductions, consider the VDP before CRA contact: https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/voluntary-disclosures-program.html
 
 **Ordering principle:** reimbursements and loan-credit repayments first (free), then salary (deductible but costly to catch up), then dividend (no deduction, cheap to catch up), then shareholder loan (deferral with a hard deadline), and never leave anything to fall into s. 15(1) by default.
 
@@ -421,7 +423,7 @@ These change and must be re-checked for the relevant year before relying on any 
 - Prescribed interest rate for employee/shareholder loan benefits (quarterly) - https://www.canada.ca/en/revenue-agency/services/tax/prescribed-interest-rates.html
 - RRSP annual dollar limit - https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html
 - Federal and provincial corporate rates, small business limit, passive income grind - provincial lane
-- Remitter-type AMWA thresholds - https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/remitting-source-deductions/how-when-pay-remit-source-deductions.html
+- Remitter-type AMWA thresholds - https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/remitting-source-deductions/how-when-remit-due-dates.html
 - Dividend gross-up and DTC percentages (federal and provincial)
 
 **Unverified in this document (flagged honestly):** the exact URL for the CRA employment by a corporation / non-insurable employment CPP-EI Explained page was not confirmed in this pass - the EI Act s. 5 statutory link and the CPP/EI rulings landing page were confirmed and should be used as the primary citations for the >40% voting-control rule. AMWA remitter thresholds and the 3%/5%/7%/10% failure-to-remit penalty tiers are stated from the CRA remitting pages but the specific page content was not re-fetched in this pass; confirm before quoting to a taxpayer. Federal/provincial rate percentages used illustratively in §8.3 are not year-pinned.

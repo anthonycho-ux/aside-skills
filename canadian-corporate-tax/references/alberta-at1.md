@@ -1,5 +1,7 @@
 # Alberta Corporate Income Tax (AT1) - Reference
 
+> Snapshot: figures below are as-of values verified for the 2026 filing year, tied to the source links in the text. Before any figure reaches a deliverable, fetch the linked source and read the current-year row. Rates and thresholds change every year; a previous-quarter snapshot is expected to be wrong for quarterly figures.
+
 Scope: a corporation with a permanent establishment (PE) in Alberta. Alberta-provincial layer only; federal T2, GST/HST, payroll and owner compensation are covered elsewhere in this pack.
 
 Primary sources (verify before relying on any figure - Alberta updates circulars without renumbering the URL):

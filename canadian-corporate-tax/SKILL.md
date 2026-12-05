@@ -3,9 +3,20 @@ name: canadian-corporate-tax
 description: Canadian corporate income tax expertise for preparing or reviewing a T2 corporate return, provincial corporate returns including the Alberta AT1, GST/HST returns, shareholder/owner compensation decisions, CCA and deductibility questions, and CRA late-filing penalties or compliance deadlines. Use whenever work touches a Canadian corporation's taxes, books, or CRA filings.
 ---
 
-## Source and currency notice
+## Currency: snapshot plus verify-at-use
 
-This skill distills public guidance from the Canada Revenue Agency and federal statute text; Crown copyright material, cited and linked to the source pages. Content was verified for tax year 2025 and 2026 payroll and filing rules. Dollar thresholds, rates, and deadlines change every year: re-verify every figure against the linked canada.ca pages for the year in question before relying on it. Operating knowledge, not tax advice; a real filing gets reviewed by someone licensed.
+The reference files are snapshots, verified for tax year 2025 and 2026 payroll and filing rules. They are inputs, not truth. The truth is the linked source page, always.
+
+Method, in order:
+
+1. Every figure in the references is an as-of value tied to a source URL. Treat the snapshot as a prior, never as the answer.
+2. Before any rate, threshold, or deadline reaches a deliverable (a computed figure, a filed amount, advice to the owner), fetch the linked canada.ca or laws-lois page and read the row for the current year. If the fetched value differs from the snapshot, the fetched value wins and the snapshot is out of date.
+3. Quarterly figures (prescribed interest rates) and annual figures (CPP ceilings, indexed amounts) are re-announced on CRA schedules; a snapshot from a previous quarter is expected to be wrong for those.
+4. Every answer built from this skill states its verification date inline, for example: figures verified against CRA sources on 2026-12-04. Never present an unverified figure as current.
+5. Legislative changes (federal or Alberta budget measures) can change law ahead of any page update. When a budget or fall economic statement has landed since the last verification, treat affected figures as unverified until confirmed against CRA or the statute text.
+
+Crown copyright notice: this skill distills and cites public CRA guidance and federal statute text. Content verified 2026-12-04.
+
 
 # Canadian Corporate Tax
 

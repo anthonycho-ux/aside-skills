@@ -1,5 +1,7 @@
 # GST/HST and Compliance Reference (Canadian Corporation)
 
+> Snapshot: figures below are as-of values verified for the 2026 filing year, tied to the source links in the text. Before any figure reaches a deliverable, fetch the linked source and read the current-year row. Rates and thresholds change every year; a previous-quarter snapshot is expected to be wrong for quarterly figures.
+
 Generic, portable reference for **a corporation** resident in Canada. Federal rules (CRA). Verified against canada.ca as of 2026-07. Rates and prescribed interest change - always re-check the linked page before relying on a numeric rate.
 
 Scope: GST/HST obligations + the full compliance, penalty, records, and relief framework. Federal income tax computation, deductions/CCA, owner compensation, and provincial corporate tax are covered in sibling files.
